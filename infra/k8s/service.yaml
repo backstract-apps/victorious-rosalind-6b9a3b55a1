@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: victorious-rosalind-6b9a3b55a1-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: victorious-rosalind-6b9a3b55a1
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
